@@ -1,0 +1,1334 @@
+{
+  "schema": "DualDev-Site-Telemetry",
+  "exportedAt": "2026-11-26T19:35:10.598Z",
+  "seoMeta": {
+    "title": "DualDev Academy | Aprenda Programação Online na Prática",
+    "metaDescription": "Aprenda Java, Python, JavaScript, HTML5 e CSS3 direto no navegador com 100 desafios práticos, editor inteligente e visualização ao vivo. Acesse grátis agora.",
+    "canonical": "https://pontooi.github.io/DualDev/",
+    "htmlLang": "pt-BR",
+    "hasViewport": true,
+    "h1Count": 1,
+    "h2Count": 0,
+    "h3Count": 0,
+    "totalImages": 0,
+    "imagesWithoutAlt": 0,
+    "hasSchemaJsonLd": true,
+    "ctaCount": 32,
+    "wordCount": 234
+  },
+  "resumoFaixaEtaria": {
+    "18 a 24 anos": 2
+  },
+  "eventos": [
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "page_view",
+      "timestamp": 1795719688301,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "DualDev Academy | Aprenda Programação Online na Prática"
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "time_on_section",
+      "timestamp": 1795719689335,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 161,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "time_on_section",
+      "timestamp": 1795719689435,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 499,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "scroll",
+      "timestamp": 1795719689665,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 697,
+      "dados": {
+        "profundidade": 50
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "time_on_section",
+      "timestamp": 1795719689967,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 948,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "scroll",
+      "timestamp": 1795719689998,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1050,
+      "dados": {
+        "profundidade": 75
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "time_on_section",
+      "timestamp": 1795719691997,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1105,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "time_on_section",
+      "timestamp": 1795719692380,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 813,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "time_on_section",
+      "timestamp": 1795719692896,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 392,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "time_on_section",
+      "timestamp": 1795719694330,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 179,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "cta_click",
+      "timestamp": 1795719695776,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 300,
+      "dados": {
+        "track": "cta-hero",
+        "texto": "Liberar Acesso ao Início",
+        "x": 293,
+        "y": 213
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "click",
+      "timestamp": 1795719695777,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 300,
+      "dados": {
+        "x": 293,
+        "y": 213,
+        "scrollY": 300
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "time_on_section",
+      "timestamp": 1795719695794,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1271,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "scroll",
+      "timestamp": 1795719696741,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1400,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "time_on_section",
+      "timestamp": 1795719697394,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1124,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 2
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "time_on_section",
+      "timestamp": 1795719697943,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1154,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "click",
+      "timestamp": 1795719698895,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 772,
+        "y": 147,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "form_start",
+      "timestamp": 1795719700681,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "origem": "access_gate"
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "click",
+      "timestamp": 1795719701102,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 574,
+        "y": 211,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "click",
+      "timestamp": 1795719704751,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 587,
+        "y": 276,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "click",
+      "timestamp": 1795719707212,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 449,
+        "y": 266,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "click",
+      "timestamp": 1795719707647,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 747,
+        "y": 288,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "click",
+      "timestamp": 1795719710012,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 686,
+        "y": 266,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "click",
+      "timestamp": 1795719710574,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 724,
+        "y": 355,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "cta_click",
+      "timestamp": 1795719712318,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Salvar e Acessar o Início →",
+        "x": 748,
+        "y": 444
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "click",
+      "timestamp": 1795719712319,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 748,
+        "y": 444,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "form_submit",
+      "timestamp": 1795719712321,
+      "url": "https://pontooi.github.io/Dualdev2/#acesso",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "nome_mascarado": "johi ***",
+        "email_mascarado": "ma***@gmail.com",
+        "servico": "Python",
+        "persona_hint": "iniciante",
+        "idade": 18,
+        "faixa_etaria": "18 a 24 anos"
+      }
+    },
+    {
+      "sessao": "sess_mwxx4z7e",
+      "tipo": "exit",
+      "timestamp": 1795719737845,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 300,
+      "dados": {
+        "duracao_total_s": 50,
+        "scroll_max": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxx61mx",
+      "tipo": "page_view",
+      "timestamp": 1795719738129,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 300,
+      "dados": {
+        "titulo": "DualDev Academy | Aprenda Programação Online na Prática"
+      }
+    },
+    {
+      "sessao": "sess_mwxx61mx",
+      "tipo": "scroll",
+      "timestamp": 1795719739549,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 658,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxx61mx",
+      "tipo": "exit",
+      "timestamp": 1795719742719,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 659,
+      "dados": {
+        "duracao_total_s": 5,
+        "scroll_max": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxx6fyk",
+      "tipo": "page_view",
+      "timestamp": 1795719756831,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "DualDev Academy | Aprenda Programação Online na Prática"
+      }
+    },
+    {
+      "sessao": "sess_mwxx6fyk",
+      "tipo": "scroll",
+      "timestamp": 1795719757487,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 496,
+      "dados": {
+        "profundidade": 75
+      }
+    },
+    {
+      "sessao": "sess_mwxx6fyk",
+      "tipo": "scroll",
+      "timestamp": 1795719757781,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 656,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxx6fyk",
+      "tipo": "click",
+      "timestamp": 1795719761427,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1256,
+        "y": 26,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "page_view",
+      "timestamp": 1795719769443,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "DualDev Academy | Aprenda Programação Online na Prática"
+      }
+    },
+    {
+      "sessao": "sess_mwxx6fyk",
+      "tipo": "exit",
+      "timestamp": 1795719779040,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 22,
+        "scroll_max": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795719780385,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1327,
+        "y": 556,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795719780828,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1326,
+        "y": 548,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "time_on_section",
+      "timestamp": 1795719788455,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 174,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 19
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "time_on_section",
+      "timestamp": 1795719788523,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 500,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "time_on_section",
+      "timestamp": 1795719788820,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1028,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "scroll",
+      "timestamp": 1795719789350,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1400,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721642831,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 699,
+        "y": 140,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "form_start",
+      "timestamp": 1795721645392,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "origem": "access_gate"
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721646110,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 589,
+        "y": 218,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721647582,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 552,
+        "y": 293,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721649035,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 449,
+        "y": 266,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721649423,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 809,
+        "y": 281,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721652569,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 686,
+        "y": 266,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721652926,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 723,
+        "y": 350,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "cta_click",
+      "timestamp": 1795721655519,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Salvar e Acessar o Início →",
+        "x": 730,
+        "y": 427
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721655519,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "x": 730,
+        "y": 427,
+        "scrollY": 1404
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "form_submit",
+      "timestamp": 1795721655521,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 1404,
+      "dados": {
+        "nome_mascarado": "johi ***",
+        "email_mascarado": "ma***@gmail.com",
+        "servico": "Python",
+        "persona_hint": "iniciante",
+        "idade": 18,
+        "faixa_etaria": "18 a 24 anos"
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "time_on_section",
+      "timestamp": 1795721656249,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 659,
+      "dados": {
+        "secao": "contato",
+        "duracao_s": 1867
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721665254,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 142,
+        "y": 100,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721665887,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 274,
+        "y": 33,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721666294,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 282,
+        "y": 33,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721666726,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 171,
+        "y": 181,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721668619,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 295,
+        "y": 472,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721671279,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 134,
+        "y": 194,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721672368,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 899,
+        "y": 310,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721673082,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1328,
+        "y": 569,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721674818,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1187,
+        "y": 147,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721676062,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1283,
+        "y": 149,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721678129,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 466,
+        "y": 38,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721679518,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 580,
+        "y": 103,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721680513,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 785,
+        "y": 103,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721681334,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 900,
+        "y": 111,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721682033,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 988,
+        "y": 113,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721683597,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 613,
+        "y": 179,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721684744,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 380,
+        "y": 32,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721685423,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 285,
+        "y": 25,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721688896,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 399,
+        "y": 31,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721690742,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 144,
+        "y": 223,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721692994,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 245,
+        "y": 85,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721693813,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 170,
+        "y": 201,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721694551,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 385,
+        "y": 82,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721695133,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 193,
+        "y": 198,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721695639,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 459,
+        "y": 74,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721696262,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 194,
+        "y": 197,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721696982,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 605,
+        "y": 29,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721699058,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 685,
+        "y": 23,
+        "scrollY": 0
+      }
+    },
+    {
+      "sessao": "sess_mwxx6pol",
+      "tipo": "click",
+      "timestamp": 1795721703546,
+      "url": "https://pontooi.github.io/Dualdev2/",
+      "viewport": {
+        "w": 1366,
+        "h": 599
+      },
+      "scrollY": 0,
+      "dados": {
+        "x": 1321,
+        "y": 556,
+        "scrollY": 0
+      }
+    }
+  ]
+}
